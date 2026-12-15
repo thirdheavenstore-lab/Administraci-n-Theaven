@@ -1,0 +1,1 @@
+{"name":"administracion-theaven","private":true,"type":"module","engines":{"node":">=20"},"dependencies":{"@netlify/blobs":"^10.0.0"},"scripts":{"test":"node --test ./test.mjs"}}
